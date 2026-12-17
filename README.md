@@ -2,18 +2,22 @@
 
 <div align="left">
 
-<p> Hello, i'm <strong>Fernanda</strong>.</br></p>
+Hello, I'm **Fernanda**! ✨
 
-💻 I’m an Information Security Analyst and a **Computer Science student**.</br>
-🔐 I specialized in Blue Team and Vulnerability Management during my Tech Residency in Cybersecurity at RNP, gaining hands-on experience with tools such as OpenVAS and DefectDojo. I have a strong passion for cybersecurity, with a focus on cyber defense, vulnerability management, and threat monitoring.</br>
-🌐 In addition, I study Web Development (Front-End), exploring modern technologies to build dynamic and responsive interfaces.
+💻 I'm an **Information Security Analyst** with degrees in **Computer Science** and **Biological Sciences**.
 
-</div>
-🚀 Areas of interest and technologies:</br>
-🔹 Blue Team & Cyber Defense</br>
-🔹 Vulnerability Management</br>  
-🔹 Computer Networks & Security</br>
-🔹 Web Development (Front-End)
+🔐 I work in Blue Team, focusing on Vulnerability Management, Cyber Defense, and Security Automation. My background includes a Tech Residency in Cybersecurity at RNP, where I gained hands-on experience with security tools and methodologies.
+
+🌐 I'm also interested in Software Development and the intersection between technology and cybersecurity, exploring ways to build secure and efficient solutions.
+
+🚀 **Areas of interest:**
+
+🔹 Blue Team & Cyber Defense  
+🔹 Vulnerability Management  
+🔹 Security Automation  
+🔹 Computer Networks & Security  
+🔹 Web Application Security  
+🔹 Software Development
 
 ##
 
